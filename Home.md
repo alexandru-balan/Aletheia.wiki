@@ -2,4 +2,4 @@
 
 ## Where to find stuff:
 
-1. [Home]()
+1. [Home](https://github.com/alexandru-balan/Aletheia/wiki) <-- You are here
